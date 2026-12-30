@@ -227,7 +227,7 @@ Based on the analysis:
 - Turning analytical findings into business recommendations
 - Documenting a reproducible Jupyter Notebook workflow
 
----
+<!-- ---
 
 ## Possible Interview Questions and Answers
 
@@ -256,4 +256,4 @@ I would add automated data quality checks, a reusable Python script, a requireme
 
 ## Presentation
 
-A slide presentation is also available: [Data Analysis with Python.pptx](Data%20Analysis%20with%20Python.pptx)
+A slide presentation is also available: [Data Analysis with Python.pptx](Data%20Analysis%20with%20Python.pptx) -->
